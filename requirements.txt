@@ -1,1 +1,17 @@
-pyyaml>=6.0.4
+# Exemplo Hello World
+
+Este projeto é um exemplo básico de programação em Python. Seu objetivo é demonstrar a execução de um programa simples que exibe a mensagem "Hello, World!" na tela.
+
+| Informação | Descrição |
+|---|---|
+| Responsável | <<preencher>> |
+| Situação | <<preencher>> |
+| Hardware | <<preencher>> |
+
+## Como instalar
+
+1. Instale o Python 3.
+2. Clone este repositório:
+
+```bash
+git clone <<URL_DO_REPOSITORIO>>
